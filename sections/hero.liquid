@@ -1,4 +1,4 @@
-
+{{ 'styles.css' | asset_url | stylesheet_tag }}
 
 {% liquid
   assign media_count = 0
@@ -454,6 +454,8 @@
         section-content-wrapper
         {{section.settings.section_width}}
         {% if request.design_mode %}hero__content-wrapper--design-mode{% endif %}
+        bg-red-500
+        justify-center items-center
       "
       style="{% render 'layout-panel-style', settings: section.settings %}"
     >

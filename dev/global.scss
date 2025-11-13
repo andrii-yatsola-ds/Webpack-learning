@@ -1,0 +1,13 @@
+.global-styles {
+  &__text {
+    color: red;
+  }
+
+  &__text-2 {
+    color: blue;
+  }
+
+  &__text-3 {
+    color: green;
+  }
+}

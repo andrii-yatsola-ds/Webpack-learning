@@ -1,0 +1,19 @@
+# Shopify Theme Check Configuration
+root: .
+extends: :default
+ignore:
+  - node_modules/**
+  - assets/**
+  - dev/**
+  - .git/**
+
+# Enable specific checks
+enabled_checks:
+  - LiquidSyntax
+  - TranslationKeyExists
+  - MissingTemplate
+  - DeprecatedFilter
+  - DeprecatedTag
+
+# Disable specific checks if needed
+disabled_checks: []

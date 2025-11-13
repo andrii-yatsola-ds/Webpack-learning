@@ -1,0 +1,1 @@
+var pubSub={events:{},subscribe:(b,u)=>{pubSub.events[b]||(pubSub.events[b]=[]),pubSub.events[b].push(u)},publish:(b,u)=>{pubSub.events[b]&&pubSub.events[b].forEach(b=>b(u))}};pubSub.subscribe("global-styles",b=>{console.log(b)}),pubSub.publish("global-styles","Hello, world!"),console.log("global.js loaded");

@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "shopify.liquid",
+    "dbaeumer.vscode-eslint"
+  ]
+}
